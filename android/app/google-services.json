@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "83935180306",
+    "firebase_url": "https://lcc-lokaprapol26-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lcc-lokaprapol26",
+    "storage_bucket": "lcc-lokaprapol26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83935180306:android:4078f803abed4175e5cacb",
+        "android_client_info": {
+          "package_name": "com.example.lcc_lokaprapol26"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAG5HsmWEA_QywbHeXOSKhqBe9zxwFcsf0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83935180306:android:7bf79eb521aabf32e5cacb",
+        "android_client_info": {
+          "package_name": "com.example.lcc_prapolbeng"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAG5HsmWEA_QywbHeXOSKhqBe9zxwFcsf0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

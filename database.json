@@ -1,0 +1,67 @@
+{
+  "teams": {
+    "team1": {
+      "name": "Tim A",
+      "score": 0,
+      "bonusPoint": 0,
+      "penaltyPoint": 0,
+      "buzzerStatus": "waiting",
+      "colorHex": "#39FF14",
+      "isActive": true
+    },
+    "team2": {
+      "name": "Tim B",
+      "score": 0,
+      "bonusPoint": 0,
+      "penaltyPoint": 0,
+      "buzzerStatus": "waiting",
+      "colorHex": "#FF4D4D",
+      "isActive": true
+    }
+  },
+  "buzzer": {
+    "isActive": false,
+    "isLocked": false,
+    "winnerTeamId": "",
+    "timestamp": 0
+  },
+  "judges": {
+    "judge1": {
+      "teamId": "",
+      "result": "pending",
+      "hasVoted": false,
+      "timestamp": 0
+    },
+    "judge2": {
+      "teamId": "",
+      "result": "pending",
+      "hasVoted": false,
+      "timestamp": 0
+    }
+  },
+  "timer": {
+    "duration": 30,
+    "remainingSeconds": 30,
+    "isRunning": false,
+    "state": "idle",
+    "startedAt": 0
+  },
+  "settings": {
+    "buzzerEnabled": true,
+    "timerEnabled": true,
+    "autoScoring": false,
+    "showAnimation": true,
+    "currentRound": 1
+  },
+  "rounds": {
+    "round_1": {
+      "roundNumber": 1,
+      "title": "Round 1",
+      "isFinished": false,
+      "isActive": true,
+      "totalQuestions": 10,
+      "currentQuestion": 1
+    }
+  },
+  "history": {}
+}

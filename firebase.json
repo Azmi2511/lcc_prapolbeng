@@ -1,0 +1,50 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "lcc-lokaprapol26",
+          "appId": "1:83935180306:android:7bf79eb521aabf32e5cacb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "lcc-lokaprapol26",
+          "configurations": {
+            "android": "1:83935180306:android:7bf79eb521aabf32e5cacb",
+            "ios": "1:83935180306:ios:7f81fbcbff36b5fde5cacb",
+            "macos": "1:83935180306:ios:7f81fbcbff36b5fde5cacb",
+            "web": "1:83935180306:web:8e05ae86ac389589e5cacb",
+            "windows": "1:83935180306:web:1af2e7cc43ee266fe5cacb"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|html)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
